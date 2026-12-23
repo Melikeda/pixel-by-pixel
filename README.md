@@ -95,15 +95,3 @@ Eğitimdeki Colab notebook'ları başlangıç noktası oldu. Bu repodaki noteboo
 OpenCV University'nin diğer ücretsiz kurslarına [buradan](https://opencv.org/free-opencv-course) ulaşabilirsiniz.
 
 Kullanılan hazır modeller kendi geliştiricilerine aittir: OpenCV DNN örnek modelleri, TensorFlow Object Detection Model Zoo (SSD MobileNet v2), OpenPose (CMU), Ultralytics (YOLO11), OpenCV Zoo (ViT tracker, YuNet).
-
----
-
-## 👩‍💻 Hakkımda
-
-**Melike Eda Külahcı**: Düzce Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi.
-Bilgisayarlı görü ve nesne tespiti üzerine çalışıyorum.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/KULLANICI_ADIN)
-[![GitHub](https://img.shields.io/badge/GitHub-Melikeda-181717?logo=github&logoColor=white)](https://github.com/Melikeda)
-
-⭐ Repoyu faydalı bulduysanız yıldız bırakmayı unutmayın!
