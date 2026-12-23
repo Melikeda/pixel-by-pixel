@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?logo=opencv&logoColor=white)
 ![Colab](https://img.shields.io/badge/Google%20Colab-ready-F9AB00?logo=googlecolab&logoColor=white)
-![Notebooks](https://img.shields.io/badge/notebooks-12-brightgreen)
+![Notebooks](https://img.shields.io/badge/notebooks-13-brightgreen)
 
 </div>
 
@@ -27,18 +27,19 @@ Kursun anlattıklarının üzerine kendi denemelerimi, karşılaştırmalarımı
 
 | # | Notebook | Konular | Colab |
 |---|----------|---------|:-----:|
-| 01 | [Görüntü Temelleri ve Renk Uzayları](01_image_basics_and_color_spaces.ipynb) | Görüntü okuma, `shape` / `dtype`, NumPy matrisi olarak görüntü, BGR ↔ RGB, kanalları ayırma/birleştirme, HSV | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/01_image_basics_and_color_spaces.ipynb) |
-| 02 | [Pikseller, Kırpma, Boyutlandırma, Çevirme](02_pixels_crop_resize_flip.ipynb) | Piksel erişimi, dilimleme ile kırpma, `resize` ve en-boy oranı, `flip` | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/02_pixels_crop_resize_flip.ipynb) |
-| 03 | [Çizim, Yazı ve Segmentasyon Sınırı](03_annotation_and_segmentation_outline.ipynb) | `line`, `circle`, `rectangle`, `putText`; tespit kutusu + etiket; SAM ile nesne sınırı | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/03_annotation_and_segmentation_outline.ipynb) |
-| 04 | [Görüntü İyileştirme ve Maskeleme](04_image_enhancement_and_masking.ipynb) | Parlaklık, kontrast, `np.clip`; global, Otsu ve adaptif eşikleme; AND / OR / XOR / NOT | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/04_image_enhancement_and_masking.ipynb) |
+| 01 | [Görüntü Okuma ve Renk Kanalları](01_reading_images_and_color_channels.ipynb) | Görüntü okuma ve `imread` bayrakları, `shape` / `dtype`, NumPy matrisi olarak görüntü, BGR ↔ RGB, kanalları ayırma/birleştirme, HSV | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/01_reading_images_and_color_channels.ipynb) |
+| 02 | [Pikseller, Kırpma, Boyutlandırma, Çevirme](02_pixels_crop_resize_flip.ipynb) | Piksel erişimi, dilimleme ile kırpma, `resize` ve en-boy oranı, interpolasyon, `flip` | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/02_pixels_crop_resize_flip.ipynb) |
+| 03 | [Görüntü Üzerine Çizim ve Yazı](03_image_annotation_basics.ipynb) | `line`, `circle`, `rectangle`, `putText`; tespit kutusu ve etiket çizme | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/03_image_annotation_basics.ipynb) |
+| 04 | [Görüntü İyileştirme ve Maskeleme](04_image_enhancement_and_masking.ipynb) | Parlaklık, kontrast, `np.clip`; global, Otsu ve adaptif eşikleme; AND / OR / XOR / NOT, logo düzenleme | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/04_image_enhancement_and_masking.ipynb) |
 | 05 | [Video Okuma ve Kaydetme](05_reading_and_writing_videos.ipynb) | `VideoCapture`, kare kare işleme, `VideoWriter`, codec ve fourcc, ffmpeg ile H.264 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/05_reading_and_writing_videos.ipynb) |
-| 06 | [Özellik Eşleştirme ve Homografi](06_feature_matching_and_homography.ipynb) | ORB, Hamming mesafesi ile eşleştirme, RANSAC, `warpPerspective` ile belge hizalama | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/06_feature_matching_and_homography.ipynb) |
+| 06 | [Belge Hizalama](06_document_alignment.ipynb) | ORB ile anahtar noktalar, Hamming mesafesi ile eşleştirme, RANSAC ile homografi, `warpPerspective` | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/06_document_alignment.ipynb) |
 | 07 | [Panorama Oluşturma](07_panorama_stitching.ipynb) | Panorama adımları, `cv2.Stitcher`, durum kodları, zor fotoğraflarda yaşanan sorunlar | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/07_panorama_stitching.ipynb) |
 | 08 | [HDR ve Ton Eşleme](08_hdr_and_tone_mapping.ipynb) | Dinamik aralık, MTB hizalama, Debevec tepki eğrisi, Drago / Reinhard / Mantiuk | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/08_hdr_and_tone_mapping.ipynb) |
-| 09 | [Nesne Takibi: SOT ve MOT](09_object_tracking.ipynb) | ViT ile tek nesne takibi, YOLO11 + ByteTrack ile çoklu takip, **güçlendirilmiş SOT** | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/09_object_tracking.ipynb) |
-| 10 | [DNN ile Yüz Tespiti](10_face_detection_dnn.ipynb) | `cv2.dnn`, SSD (ResNet-10) ve YuNet, OpenCV 4/5 uyumluluğu | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/10_face_detection_dnn.ipynb) |
-| 11 | [Nesne Tespiti: SSD MobileNet v2](11_object_detection_ssd_mobilenet.ipynb) | TensorFlow modelini OpenCV ile çalıştırma, 80 COCO sınıfı, güven eşiğinin etkisi | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/11_object_detection_ssd_mobilenet.ipynb) |
-| 12 | [İnsan Pozu Tahmini: OpenPose](13_openpose.ipynb) | Caffe modeli, 15 anahtar nokta, olasılık haritaları, iskelet çizimi | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/13_openpose.ipynb) |
+| 09 | [Nesne Takibi](09_object_Tracking.ipynb) | OpenCV'nin hazır tracker'larıyla videoda nesne takibi | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/09_object_Tracking.ipynb) |
+| 10 | [Nesne Takibi: SOT ve MOT](10_object_tracking_sot_mot.ipynb) | ViT ile tek nesne takibi, YOLO11 + ByteTrack ile çoklu takip, **güçlendirilmiş SOT** | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/10_object_tracking_sot_mot.ipynb) |
+| 11 | [DNN ile Yüz Tespiti](11_face_detection_dnn.ipynb) | `cv2.dnn`, SSD (ResNet-10) ve YuNet yüz dedektörleri, OpenCV 4/5 uyumluluğu | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/11_face_detection_dnn.ipynb) |
+| 12 | [Nesne Tespiti: SSD MobileNet v2](12_object_detection_ssd_mobilenet.ipynb) | TensorFlow modelini OpenCV ile çalıştırma, 80 COCO sınıfı, güven eşiğinin etkisi | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/12_object_detection_ssd_mobilenet.ipynb) |
+| 13 | [İnsan Pozu Tahmini: OpenPose](13_openpose.ipynb) | Caffe modeli, 15 anahtar nokta, olasılık haritaları, iskelet çizimi | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/pixel-by-pixel/blob/main/13_openpose.ipynb) |
 
 > 💡 **Colab** butonuna tıklayarak her notebook'u kurulum yapmadan tarayıcıda çalıştırabilirsiniz.
 
@@ -51,7 +52,6 @@ Notebook'larda temel konuların yanında kendi denemelerim ve çözümlerim de v
 - **Görselleri dosya indirmeden üretmek:** Damalı tahta ve logo gibi örnekleri NumPy ve OpenCV çizim fonksiyonlarıyla kendim oluşturdum.
 - **Taşma (overflow) karşılaştırması:** `uint8` görüntülerde NumPy toplama ile `cv2.add` arasındaki farkı ve `np.clip` ile çözümünü gösterdim.
 - **Hue kaydırmada doğru başa sarma:** OpenCV'nin 0–179 aralığında `% 180` ile renk çemberine uygun kaydırma.
-- **SAM ile segmentasyon sınırı:** COCO'da olmayan bir nesnenin (roket) sınırını Segment Anything modeliyle bulup OpenCV ile çizdim.
 - **Güçlendirilmiş tek nesne takibi:** Hazır tracker'ın hedefi kaybedip başka birine atlaması sorununu güven skoru, hareket tahmini ve renk histogramıyla çözdüm. Test videosunda **yanlış kişiyi takip ettiği kare sayısı 100'den 2'ye** indi.
 - **OpenCV 5 uyumluluğu:** OpenCV 5, Caffe ve TensorFlow model okuyucularını kaldırdı. Notebook'lar bu durumu algılayıp gerekirse OpenCV 4'ü ayrı bir klasöre kurarak çalışıyor.
 
@@ -64,7 +64,7 @@ Notebook'larda temel konuların yanında kendi denemelerim ve çözümlerim de v
 | **OpenCV** | Görüntü ve video işleme, DNN ile model çalıştırma |
 | **NumPy** | Görüntüleri matris olarak işleme |
 | **Matplotlib** | Görselleştirme |
-| **Ultralytics (YOLO11, SAM)** | Nesne tespiti, takip ve segmentasyon |
+| **Ultralytics (YOLO11)** | Nesne tespiti ve çoklu nesne takibi |
 | **Google Colab** | Notebook'ları çalıştırma |
 
 ---
@@ -83,7 +83,7 @@ pip install "opencv-python<5" numpy matplotlib jupyter
 jupyter notebook
 ```
 
-> ⚠️ DNN bölümlerindeki (10–12) Caffe ve TensorFlow modelleri **OpenCV 4** gerektirir. OpenCV 5 bu model formatlarını desteklemez.
+> ⚠️ DNN bölümlerindeki (11–13) Caffe ve TensorFlow modelleri **OpenCV 4** gerektirir. OpenCV 5 bu model formatlarını desteklemez.
 
 ---
 
@@ -94,7 +94,7 @@ Eğitimdeki Colab notebook'ları başlangıç noktası oldu. Bu repodaki noteboo
 
 OpenCV University'nin diğer ücretsiz kurslarına [buradan](https://opencv.org/free-opencv-course) ulaşabilirsiniz.
 
-Kullanılan hazır modeller kendi geliştiricilerine aittir: OpenCV DNN örnek modelleri, TensorFlow Object Detection Model Zoo (SSD MobileNet v2), OpenPose (CMU), Ultralytics (YOLO11, SAM).
+Kullanılan hazır modeller kendi geliştiricilerine aittir: OpenCV DNN örnek modelleri, TensorFlow Object Detection Model Zoo (SSD MobileNet v2), OpenPose (CMU), Ultralytics (YOLO11), OpenCV Zoo (ViT tracker, YuNet).
 
 ---
 
